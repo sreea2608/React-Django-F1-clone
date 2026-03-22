@@ -1,0 +1,327 @@
+.schedule-page { min-height: 100vh; }
+
+/* Hero */
+.schedule-hero {
+  background: linear-gradient(135deg, #0a0a12 0%, #1a0000 60%, #15151e 100%);
+  padding: 60px 20px;
+  border-bottom: 3px solid #e10600;
+  position: relative;
+  overflow: hidden;
+}
+
+.schedule-hero::after {
+  content: 'CALENDAR';
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 7rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.03);
+  letter-spacing: 4px;
+  pointer-events: none;
+}
+
+.schedule-hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.schedule-hero-eyebrow {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #e10600;
+  margin-bottom: 10px;
+}
+
+.schedule-hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  color: white;
+  margin-bottom: 12px;
+  letter-spacing: -1px;
+}
+
+.schedule-hero-sub {
+  font-size: 0.95rem;
+  color: #67676d;
+  margin-bottom: 24px;
+}
+
+/* Season selector */
+.season-selector {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.season-btn {
+  background: transparent;
+  border: 2px solid #38383f;
+  color: #67676d;
+  padding: 8px 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 1px;
+}
+
+.season-btn:hover {
+  border-color: #e10600;
+  color: white;
+}
+
+.season-btn.active {
+  background-color: #e10600;
+  border-color: #e10600;
+  color: white;
+}
+
+/* Body */
+.schedule-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+/* Section header */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.section-header-line {
+  width: 4px;
+  height: 24px;
+  background-color: #e10600;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.section-header h2 {
+  font-size: 1.2rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: white;
+  margin: 0;
+}
+
+.schedule-badge {
+  background-color: #e10600;
+  color: white;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 20px;
+  letter-spacing: 1px;
+}
+
+/* Race cards grid */
+.race-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* Race card */
+.race-card {
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+}
+
+.race-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+  border-color: #67676d;
+}
+
+.race-card.next {
+  border-color: #e10600;
+  box-shadow: 0 0 20px rgba(225,6,0,0.2);
+}
+
+/* Next race label */
+.race-card-next-label {
+  background-color: #e10600;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 6px 16px;
+  text-align: center;
+}
+
+/* Card header */
+.race-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 16px 0;
+}
+
+.race-card-round {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #e10600;
+}
+
+.race-card-country {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #67676d;
+}
+
+/* Race name */
+.race-card-name {
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 10px 16px 6px;
+  line-height: 1.3;
+}
+
+.race-card-circuit,
+.race-card-city {
+  font-size: 0.8rem;
+  color: #67676d;
+  margin: 2px 16px;
+}
+
+/* Schedule breakdown */
+.race-card-schedule {
+  margin: 16px 0 0;
+  border-top: 1px solid #38383f;
+}
+
+.race-schedule-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 16px;
+  font-size: 0.78rem;
+  color: #a8a8b3;
+  border-bottom: 1px solid #38383f;
+}
+
+.race-schedule-row:last-child { border-bottom: none; }
+
+.race-schedule-row.sprint {
+  color: #ff8000;
+}
+
+.race-schedule-row.race-day {
+  color: white;
+  font-weight: 700;
+  background-color: rgba(225,6,0,0.08);
+}
+
+/* Completed races */
+.completed-races-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.completed-race-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  padding: 14px 20px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.completed-race-row:hover { opacity: 1; }
+
+.completed-race-round {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #e10600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  min-width: 70px;
+  flex-shrink: 0;
+}
+
+.completed-race-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.completed-race-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: white;
+  text-transform: uppercase;
+}
+
+.completed-race-circuit {
+  font-size: 0.75rem;
+  color: #67676d;
+}
+
+.completed-race-date {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #a8a8b3;
+  flex-shrink: 0;
+}
+
+.completed-race-status {
+  font-size: 0.75rem;
+  color: #00a550;
+  flex-shrink: 0;
+}
+
+/* Empty */
+.schedule-empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: #67676d;
+}
+.race-card-circuit-link {
+  display: inline-block;
+  font-size: 0.8rem;
+  color: #e10600;
+  font-weight: 700;
+  text-decoration: none;
+  margin: 4px 16px;
+  transition: color 0.2s ease;
+}
+
+.race-card-circuit-link:hover { color: white; }
+
+/* Responsive */
+@media (max-width: 600px) {
+  .race-cards-grid { grid-template-columns: 1fr; }
+
+  .completed-race-row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}

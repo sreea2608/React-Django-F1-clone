@@ -1,0 +1,233 @@
+.teams-page {
+  min-height: 100vh;
+}
+
+/* Hero */
+.teams-hero {
+  background: linear-gradient(135deg, #0a0a12 0%, #1a0000 60%, #15151e 100%);
+  padding: 60px 20px;
+  border-bottom: 3px solid #e10600;
+  position: relative;
+  overflow: hidden;
+}
+
+.teams-hero::after {
+  content: 'TEAMS';
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 9rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.03);
+  letter-spacing: 4px;
+  pointer-events: none;
+}
+
+.teams-hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.teams-hero-eyebrow {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #e10600;
+  margin-bottom: 10px;
+}
+
+.teams-hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  color: white;
+  margin-bottom: 12px;
+  letter-spacing: -1px;
+}
+
+.teams-hero-sub {
+  font-size: 0.95rem;
+  color: #67676d;
+  margin: 0;
+}
+
+/* Body */
+.teams-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Teams list */
+.teams-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.team-row-link {
+  text-decoration: none;
+  display: block;
+}
+
+.team-row {
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.team-row::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 60%, rgba(255,255,255,0.02) 100%);
+  pointer-events: none;
+}
+
+.team-row:hover {
+  background-color: #252533;
+  transform: translateX(4px);
+  border-color: #67676d;
+}
+
+/* Index number */
+.team-row-index {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.08);
+  font-style: italic;
+  min-width: 44px;
+  flex-shrink: 0;
+}
+
+/* Logo */
+.team-row-logo-wrap {
+  width: 80px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.team-row-logo {
+  max-width: 80px;
+  max-height: 50px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.team-row-logo-placeholder {
+  font-size: 1rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+/* Info */
+.team-row-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.team-row-name {
+  font-size: 1.2rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.team-row-base {
+  font-size: 0.82rem;
+  color: #67676d;
+  margin: 0;
+}
+
+/* Drivers count */
+.team-row-drivers {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+  min-width: 60px;
+}
+
+.team-row-drivers-count {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #e10600;
+  line-height: 1;
+}
+
+.team-row-drivers-label {
+  font-size: 0.65rem;
+  color: #67676d;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Car image */
+.team-row-car-wrap {
+  width: 180px;
+  flex-shrink: 0;
+}
+
+.team-row-car {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Arrow */
+.team-row-arrow {
+  color: #38383f;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.team-row:hover .team-row-arrow {
+  color: white;
+  transform: translateX(4px);
+}
+
+/* Empty */
+.teams-empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: #67676d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .team-row {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .team-row-car-wrap { display: none; }
+  .team-row-index    { display: none; }
+
+  .team-row-logo-wrap {
+    width: 60px;
+    height: 40px;
+  }
+}

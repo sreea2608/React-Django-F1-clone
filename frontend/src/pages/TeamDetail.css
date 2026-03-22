@@ -1,0 +1,187 @@
+.team-detail {
+  min-height: 100vh;
+}
+
+/* Hero */
+.team-detail-hero {
+  background: linear-gradient(135deg, #0a0a12 0%, #15151e 100%);
+  position: relative;
+  overflow: hidden;
+  min-height: 320px;
+}
+
+.team-detail-glow {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 70%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.team-detail-hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+  gap: 40px;
+}
+
+/* Back */
+.team-detail-back {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #67676d;
+  text-decoration: none;
+  margin-bottom: 28px;
+  transition: color 0.2s ease;
+}
+
+.team-detail-back:hover { color: white; }
+
+/* Logo */
+.team-detail-logo {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  margin-bottom: 20px;
+  display: block;
+}
+
+.team-detail-logo-placeholder {
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+/* Name */
+.team-detail-name {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  margin: 0 0 12px;
+  line-height: 1.1;
+}
+
+.team-detail-base {
+  font-size: 0.9rem;
+  color: #67676d;
+  margin: 0;
+}
+
+/* Car */
+.team-detail-car-wrap {
+  flex-shrink: 0;
+  max-width: 500px;
+  width: 100%;
+}
+
+.team-detail-car {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 24px rgba(0,0,0,0.5));
+}
+
+/* Body */
+.team-detail-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+/* Stats */
+.team-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.team-stat-card {
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.team-stat-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #67676d;
+}
+
+.team-stat-value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+}
+
+/* Description */
+.team-description-text {
+  color: #a8a8b3;
+  line-height: 1.8;
+  font-size: 0.95rem;
+  max-width: 800px;
+}
+
+/* Drivers grid */
+.team-drivers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 600px;
+}
+
+/* Section header */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.section-header-line {
+  width: 4px;
+  height: 24px;
+  background-color: #e10600;
+  border-radius: 2px;
+}
+
+.section-header h2 {
+  font-size: 1.1rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: white;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .team-detail-hero-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .team-detail-car-wrap {
+    max-width: 100%;
+  }
+}

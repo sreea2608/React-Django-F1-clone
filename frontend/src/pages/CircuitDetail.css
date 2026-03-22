@@ -1,0 +1,289 @@
+.circuit-detail { min-height: 100vh; }
+
+/* Hero */
+.circuit-detail-hero {
+  position: relative;
+  background: linear-gradient(135deg, #0a0a12, #15151e);
+  padding: 80px 20px 60px;
+  border-bottom: 3px solid #e10600;
+  overflow: hidden;
+  min-height: 300px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.circuit-detail-hero-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.circuit-detail-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.12;
+  filter: blur(3px);
+}
+
+.circuit-detail-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10,10,18,0.5), rgba(10,10,18,0.95));
+}
+
+.circuit-detail-hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+/* Back link */
+.circuit-detail-back {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #67676d;
+  text-decoration: none;
+  margin-bottom: 24px;
+  transition: color 0.2s ease;
+}
+
+.circuit-detail-back:hover { color: white; }
+
+/* Location */
+.circuit-detail-location {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #e10600;
+  margin-bottom: 12px;
+}
+
+/* Name */
+.circuit-detail-name {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  margin: 0;
+  line-height: 1.1;
+}
+
+/* Body */
+.circuit-detail-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 56px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+/* Section header */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.section-header-line {
+  width: 4px;
+  height: 24px;
+  background-color: #e10600;
+  border-radius: 2px;
+}
+
+.section-header h2 {
+  font-size: 1.1rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: white;
+  margin: 0;
+}
+
+/* Stats */
+.circuit-detail-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.circuit-detail-stat {
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.2s ease;
+}
+
+.circuit-detail-stat:hover { border-color: #67676d; }
+
+.circuit-detail-stat.highlight {
+  border-color: #e10600;
+  background-color: rgba(225,6,0,0.05);
+}
+
+.cds-icon  { font-size: 1.2rem; }
+
+.cds-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #67676d;
+}
+
+.cds-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: white;
+}
+
+.circuit-detail-stat.highlight .cds-value {
+  color: #e10600;
+  font-size: 1.3rem;
+}
+
+/* Circuit image */
+.circuit-detail-img-wrap {
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid #38383f;
+  background-color: #1e1e2a;
+}
+
+.circuit-detail-img {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: contain;
+  display: block;
+}
+
+/* Race weekend card */
+.circuit-races-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.circuit-race-card {
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 6px;
+  overflow: hidden;
+  max-width: 600px;
+}
+
+.circuit-race-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: #252533;
+  border-bottom: 1px solid #38383f;
+}
+
+.circuit-race-round {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #e10600;
+}
+
+.circuit-race-status {
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.circuit-race-status.done     { color: #00a550; }
+.circuit-race-status.upcoming { color: #ff8000; }
+
+.circuit-race-name {
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 16px 20px 0;
+  margin: 0;
+}
+
+/* Schedule rows */
+.circuit-race-schedule {
+  padding: 12px 20px;
+}
+
+.crs-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 0.8rem;
+  color: #a8a8b3;
+  border-bottom: 1px solid #38383f;
+}
+
+.crs-row:last-child { border-bottom: none; }
+
+.crs-row.sprint   { color: #ff8000; }
+
+.crs-row.race-day {
+  color: white;
+  font-weight: 700;
+  background-color: rgba(225,6,0,0.06);
+  margin: 0 -20px;
+  padding: 10px 20px;
+}
+
+/* Results button */
+.circuit-race-results-btn {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  background-color: rgba(225,6,0,0.1);
+  border-top: 1px solid #38383f;
+  color: #e10600;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.circuit-race-results-btn:hover {
+  background-color: rgba(225,6,0,0.2);
+  color: white;
+}
+
+/* No data */
+.no-data-circuit {
+  color: #67676d;
+  font-size: 0.9rem;
+  padding: 30px;
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .circuit-detail-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

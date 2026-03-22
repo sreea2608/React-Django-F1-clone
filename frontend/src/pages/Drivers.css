@@ -1,0 +1,257 @@
+.drivers-page {
+  min-height: 100vh;
+}
+
+/* Hero */
+.drivers-hero {
+  background: linear-gradient(135deg, #0a0a12 0%, #1a0000 60%, #15151e 100%);
+  padding: 60px 20px;
+  border-bottom: 3px solid #e10600;
+  position: relative;
+  overflow: hidden;
+}
+
+.drivers-hero::after {
+  content: 'DRIVERS';
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 8rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.03);
+  letter-spacing: 4px;
+  pointer-events: none;
+}
+
+.drivers-hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.drivers-hero-eyebrow {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #e10600;
+  margin-bottom: 10px;
+}
+
+.drivers-hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  color: white;
+  margin-bottom: 12px;
+  letter-spacing: -1px;
+}
+
+.drivers-hero-sub {
+  font-size: 0.95rem;
+  color: #67676d;
+  margin: 0;
+}
+
+/* Body */
+.drivers-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Search */
+.drivers-search-wrap {
+  position: relative;
+  margin-bottom: 16px;
+  max-width: 480px;
+}
+
+.drivers-search {
+  width: 100%;
+  padding: 12px 44px 12px 16px;
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  color: white;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.drivers-search:focus {
+  border-color: #e10600;
+}
+
+.drivers-search::placeholder {
+  color: #67676d;
+}
+
+.drivers-search-clear {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #67676d;
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 4px;
+}
+
+.drivers-search-clear:hover {
+  color: white;
+}
+
+/* Count */
+.drivers-count {
+  font-size: 0.82rem;
+  color: #67676d;
+  margin-bottom: 28px;
+}
+
+.drivers-count span {
+  color: #e10600;
+  font-weight: 700;
+}
+
+/* Grid */
+.drivers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* Empty state */
+.drivers-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: #67676d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.drivers-empty strong {
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .drivers-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+}
+/* Controls row */
+.drivers-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+/* View toggle */
+.drivers-view-toggle {
+  display: flex;
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.toggle-btn {
+  background: transparent;
+  border: none;
+  color: #67676d;
+  padding: 10px 20px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-right: 1px solid #38383f;
+}
+
+.toggle-btn:last-child { border-right: none; }
+
+.toggle-btn:hover  { color: white; background-color: #252533; }
+.toggle-btn.active { color: white; background-color: #e10600; }
+
+/* Team groups container — 2 teams per row */
+.drivers-by-team {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px 48px;
+}
+
+/* Individual team group */
+.team-group {}
+
+/* Team header */
+.team-group-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  width: 100%;
+}
+
+.team-group-color-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.team-group-name {
+  font-size: 1rem;
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+  flex: 1;
+}
+
+.team-group-count {
+  font-size: 0.72rem;
+  color: #67676d;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Drivers inside a group — always side by side */
+.team-group-drivers {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .drivers-by-team {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .drivers-by-team {
+    grid-template-columns: 1fr;
+  }
+
+  .drivers-controls   { flex-direction: column; align-items: stretch; }
+  .drivers-view-toggle { width: 100%; }
+  .toggle-btn         { flex: 1; text-align: center; }
+}

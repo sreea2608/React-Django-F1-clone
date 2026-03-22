@@ -1,0 +1,274 @@
+.driver-detail {
+  min-height: 100vh;
+}
+
+/* Hero */
+.driver-detail-hero {
+  background: linear-gradient(135deg, #0a0a12 0%, #15151e 100%);
+  position: relative;
+  overflow: hidden;
+  min-height: 400px;
+}
+
+.driver-detail-glow {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 60%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.driver-detail-hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  position: relative;
+  z-index: 1;
+  gap: 40px;
+}
+
+/* Back link */
+.driver-detail-back {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #67676d;
+  text-decoration: none;
+  margin-bottom: 24px;
+  transition: color 0.2s ease;
+}
+
+.driver-detail-back:hover { color: white; }
+
+/* Number */
+.driver-detail-number {
+  font-size: 6rem;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1;
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+/* Name */
+.driver-detail-firstname {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #a8a8b3;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.driver-detail-lastname {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  margin: 4px 0 16px;
+  line-height: 1;
+}
+
+/* Abbreviation badge */
+.driver-detail-abbr {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 0.85rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: white;
+  border-radius: 2px;
+  margin-bottom: 16px;
+}
+
+/* Team */
+.driver-detail-team {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #a8a8b3;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.driver-detail-team:hover { color: white; }
+
+.driver-detail-team-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Driver image */
+.driver-detail-img-wrap {
+  flex-shrink: 0;
+  width: 320px;
+  height: 360px;
+}
+
+.driver-detail-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 4px;
+}
+
+.driver-detail-img-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, #1e1e2a, #38383f);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  font-weight: 900;
+  color: #38383f;
+  border-radius: 4px;
+  letter-spacing: 4px;
+}
+
+/* Body */
+.driver-detail-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+/* Stats grid */
+.driver-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.driver-stat-card {
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.driver-stat-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #67676d;
+}
+
+.driver-stat-value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: white;
+}
+
+/* Bio */
+.driver-bio-text {
+  color: #a8a8b3;
+  line-height: 1.8;
+  font-size: 0.95rem;
+  max-width: 800px;
+}
+
+/* Team card */
+.driver-team-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  padding: 20px 24px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  max-width: 500px;
+}
+
+.driver-team-card:hover {
+  background-color: #252533;
+  border-color: #67676d;
+}
+
+.driver-team-logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.driver-team-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 4px;
+}
+
+.driver-team-base {
+  font-size: 0.82rem;
+  color: #67676d;
+  margin: 0;
+}
+
+.driver-team-arrow {
+  margin-left: auto;
+  color: #67676d;
+  font-size: 1.2rem;
+}
+
+/* Section header reuse */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.section-header-line {
+  width: 4px;
+  height: 24px;
+  background-color: #e10600;
+  border-radius: 2px;
+}
+
+.section-header h2 {
+  font-size: 1.1rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: white;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .driver-detail-hero-inner {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+  }
+
+  .driver-detail-img-wrap {
+    width: 220px;
+    height: 260px;
+  }
+
+  .driver-detail-number { font-size: 4rem; }
+  .driver-detail-team   { justify-content: center; }
+}

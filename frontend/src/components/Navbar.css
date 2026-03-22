@@ -1,0 +1,121 @@
+.f1-navbar {
+  background-color: #15151e;
+  border-bottom: 3px solid #e10600;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.f1-navbar-top {
+  background-color: #15151e;
+}
+
+.f1-navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.f1-logo {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  text-decoration: none;
+}
+
+.f1-logo-text {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #e10600;
+  letter-spacing: -2px;
+  font-style: italic;
+  line-height: 1;
+}
+
+.f1-logo-sup {
+  font-size: 0.7rem;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Nav links */
+.f1-nav-links {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+.f1-nav-links li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 8px 14px;
+  border-radius: 2px;
+  transition: all 0.2s ease;
+}
+
+.f1-nav-links li a:hover,
+.f1-nav-links li a.active {
+  color: #e10600;
+  background-color: rgba(225, 6, 0, 0.1);
+}
+
+/* Hamburger (mobile) */
+.f1-hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.f1-hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background-color: white;
+  border-radius: 2px;
+}
+
+/* Mobile menu */
+.f1-mobile-menu {
+  display: flex;
+  flex-direction: column;
+  background-color: #1e1e2a;
+  padding: 8px 0;
+}
+
+.f1-mobile-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 14px 24px;
+  border-bottom: 1px solid #38383f;
+  transition: color 0.2s ease;
+}
+
+.f1-mobile-menu a:hover {
+  color: #e10600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .f1-nav-links  { display: none; }
+  .f1-hamburger  { display: flex; }
+}

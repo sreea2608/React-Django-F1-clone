@@ -1,0 +1,97 @@
+.driver-card-link {
+  text-decoration: none;
+  display: block;
+}
+
+.driver-card {
+  background-color: #1e1e2a;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid #38383f;
+}
+
+.driver-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+/* Driver number watermark */
+.driver-card-number {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 3rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.07);
+  line-height: 1;
+  font-style: italic;
+  z-index: 0;
+}
+
+/* Image */
+.driver-card-img-wrap {
+  width: 100%;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  background: linear-gradient(180deg, #1e1e2a 0%, #38383f 100%);
+}
+
+.driver-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.3s ease;
+}
+
+.driver-card:hover .driver-card-img {
+  transform: scale(1.04);
+}
+
+.driver-card-img-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #38383f;
+  letter-spacing: 2px;
+}
+
+/* Info */
+.driver-card-info {
+  padding: 12px 14px;
+  position: relative;
+  z-index: 1;
+}
+
+.driver-card-firstname {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: #a8a8b3;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.driver-card-lastname {
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.driver-card-team {
+  font-size: 0.72rem;
+  color: #67676d;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 4px 0 0 0;
+}

@@ -1,0 +1,287 @@
+.results-page { min-height: 100vh; }
+
+/* Hero */
+.results-hero {
+  background: linear-gradient(135deg, #0a0a12 0%, #1a0000 60%, #15151e 100%);
+  padding: 60px 20px;
+  border-bottom: 3px solid #e10600;
+  position: relative;
+  overflow: hidden;
+}
+
+.results-hero::after {
+  content: 'RESULTS';
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 8rem;
+  font-weight: 900;
+  color: rgba(255,255,255,0.03);
+  letter-spacing: 4px;
+  pointer-events: none;
+}
+
+.results-hero-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.results-hero-eyebrow {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #e10600;
+  margin-bottom: 10px;
+}
+
+.results-hero-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  color: white;
+  margin-bottom: 24px;
+  letter-spacing: -1px;
+}
+
+/* Season selector (shared with Schedule) */
+.season-selector {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.season-btn {
+  background: transparent;
+  border: 2px solid #38383f;
+  color: #67676d;
+  padding: 8px 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 1px;
+}
+
+.season-btn:hover  { border-color: #e10600; color: white; }
+.season-btn.active { background-color: #e10600; border-color: #e10600; color: white; }
+
+/* Body */
+.results-body {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Tabs */
+.results-tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 36px;
+  border-bottom: 2px solid #38383f;
+  flex-wrap: wrap;
+}
+
+.results-tab {
+  background: transparent;
+  border: none;
+  color: #67676d;
+  padding: 12px 24px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+}
+
+.results-tab:hover  { color: white; }
+.results-tab.active { color: white; border-bottom-color: #e10600; }
+
+/* Standings table */
+.standings-table-wrap {
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.standings-thead {
+  display: grid;
+  grid-template-columns: 60px 1fr 1fr 80px 60px 60px;
+  padding: 12px 20px;
+  background-color: #38383f;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #a8a8b3;
+  gap: 8px;
+}
+
+/* Override for constructor tab (fewer columns) */
+.standings-section .standings-thead {
+  grid-template-columns: 60px 1fr 80px 80px;
+}
+.standings-section .standings-row {
+  grid-template-columns: 60px 1fr 80px 80px;
+}
+
+.standings-row {
+  display: grid;
+  grid-template-columns: 60px 1fr 1fr 80px 60px 60px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #38383f;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.15s ease;
+}
+
+.standings-row:last-child { border-bottom: none; }
+.standings-row:hover       { background-color: #252533; }
+.standings-row.top-three   { background-color: rgba(225,6,0,0.04); }
+.standings-row.dnf         { opacity: 0.5; }
+
+/* Cell styles */
+.s-pos {
+  font-size: 1rem;
+  font-weight: 900;
+  color: #67676d;
+}
+
+.s-driver {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.s-color-bar {
+  width: 3px;
+  height: 22px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.s-driver-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.s-driver-abbr {
+  font-size: 0.72rem;
+  color: #67676d;
+  letter-spacing: 1px;
+}
+
+.fastest-lap {
+  font-size: 0.75rem;
+  margin-left: 4px;
+}
+
+.s-nationality,
+.s-team  { font-size: 0.82rem; color: #a8a8b3; }
+.s-wins  { font-size: 0.85rem; color: #a8a8b3; font-weight: 700; }
+.s-pts   { font-size: 1rem; font-weight: 900; color: #e10600; text-align: right; }
+
+/* Race selector */
+.race-selector {
+  margin-bottom: 28px;
+}
+
+.race-selector-label {
+  font-size: 0.8rem;
+  color: #67676d;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.race-selector-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.race-selector-btn {
+  background-color: #1e1e2a;
+  border: 1px solid #38383f;
+  color: #a8a8b3;
+  padding: 8px 14px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.race-selector-btn:hover {
+  border-color: #e10600;
+  color: white;
+}
+
+.race-selector-btn.active {
+  background-color: #e10600;
+  border-color: #e10600;
+  color: white;
+}
+
+.race-selector-round {
+  font-size: 0.68rem;
+  opacity: 0.7;
+}
+
+/* Race results header */
+.race-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.race-results-header h3 {
+  font-size: 1.2rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: white;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.race-results-header span {
+  font-size: 0.8rem;
+  color: #67676d;
+}
+
+/* No data */
+.no-data {
+  color: #67676d;
+  font-size: 0.9rem;
+  padding: 40px;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .standings-thead,
+  .standings-row {
+    grid-template-columns: 40px 1fr 80px;
+  }
+
+  .s-nationality,
+  .s-wins { display: none; }
+}
